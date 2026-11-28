@@ -1,0 +1,150 @@
+/* ==========================================================================
+   Stivora Design Tokens
+   All colors, spacing, typography, radii, and elevation live here.
+   Components must reference CSS variables and never hardcode hex values.
+   ========================================================================== */
+
+:root {
+  /* Core Brand Palette */
+  --color-royal-blue: #2F6BFF;
+  --color-royal-purple: #5B2BD9;
+  --color-deep-indigo: #3A1F8F;
+  --color-vibrant-pink: #E91E8F;
+  --color-sunset-orange: #FF7A00;
+  --color-golden-yellow: #F4B400;
+
+  /* Support & Semantic Colors */
+  --color-success: #22C3A0;
+  --color-success-text: #0C755E;
+  --color-success-bg: #E7FAF5;
+  --color-danger: #D12452;
+  --color-danger-bg: #FFF0F4;
+  --color-danger-border: #F8C6D4;
+
+  /* Light Mode Neutrals (~80% of surface area) */
+  --bg-page: #FFFFFF;
+  --bg-subtle: #FAF8FF;
+  --bg-surface: #FFFFFF;
+  --bg-soft: #F1EFFE;
+  --bg-soft-hover: #E8E4FC;
+  --bg-input: #FFFFFF;
+  --bg-overlay: rgba(30, 27, 75, 0.45);
+  --bg-glass: rgba(255, 255, 255, 0.9);
+
+  /* Text Tokens (WCAG AA verified on light surfaces) */
+  --text-primary: #1E1B4B;
+  --text-heading: #3A1F8F;
+  --text-secondary: #433E6E;
+  --text-muted: #5C5785;
+  --text-on-brand: #FFFFFF;
+  --text-on-gold: #1E1B4B;
+  --text-link: #2F6BFF;
+  --text-link-hover: #5B2BD9;
+
+  /* Borders & Dividers */
+  --border-subtle: #E4E0F5;
+  --border-strong: #C9C1EB;
+  --border-focus: #2F6BFF;
+
+  /* Signature Gradients */
+  --gradient-signature: linear-gradient(135deg, var(--color-royal-blue) 0%, var(--color-royal-purple) 52%, var(--color-vibrant-pink) 100%);
+  --gradient-signature-hover: linear-gradient(135deg, #255BE0 0%, #4E22C2 52%, #D4177F 100%);
+  --gradient-line: linear-gradient(90deg, var(--color-royal-blue) 0%, var(--color-royal-purple) 52%, var(--color-vibrant-pink) 85%, var(--color-golden-yellow) 100%);
+  --gradient-play: linear-gradient(135deg, var(--color-sunset-orange) 0%, var(--color-golden-yellow) 100%);
+  --gradient-card-glow: linear-gradient(180deg, rgba(47, 107, 255, 0.05) 0%, rgba(91, 43, 217, 0.03) 100%);
+
+  /* Badge Tokens */
+  --badge-verified-bg: #E9F1FF;
+  --badge-verified-text: #1B4FD6;
+  --badge-verified-border: #C4D9FF;
+
+  --badge-ai-bg: #F1EFFE;
+  --badge-ai-text: #5B2BD9;
+  --badge-ai-border: #D9D0FC;
+
+  --badge-personalized-bg: #FDEBF5;
+  --badge-personalized-text: #B9126F;
+  --badge-personalized-border: #F9C6E3;
+
+  --badge-gold-bg: #FFF7DF;
+  --badge-gold-border: #F4B400;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(30, 27, 75, 0.05);
+  --shadow-sm: 0 4px 12px rgba(58, 31, 143, 0.06);
+  --shadow-md: 0 10px 28px rgba(58, 31, 143, 0.08);
+  --shadow-lg: 0 18px 44px rgba(58, 31, 143, 0.12);
+  --shadow-focus: 0 0 0 3px rgba(47, 107, 255, 0.25);
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  --font-urdu: 'Noto Nastaliq Urdu', 'Noto Sans Arabic', serif;
+  --font-arabic: 'Noto Sans Arabic', system-ui, sans-serif;
+  --font-hindi: 'Noto Sans Devanagari', 'Inter', sans-serif;
+
+  /* Layout & Spacing */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+
+  --container-max: 1240px;
+  --header-height: 68px;
+  --mobile-nav-height: 68px;
+
+  /* Transitions */
+  --ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 160ms;
+  --duration-normal: 260ms;
+}
+
+[data-theme="dark"] {
+  --bg-page: #14122E;
+  --bg-subtle: #191638;
+  --bg-surface: #1F1B44;
+  --bg-soft: #272254;
+  --bg-soft-hover: #312B66;
+  --bg-input: #1A173A;
+  --bg-overlay: rgba(8, 7, 20, 0.7);
+  --bg-glass: rgba(20, 18, 46, 0.92);
+
+  --text-primary: #F4F2FF;
+  --text-heading: #FFFFFF;
+  --text-secondary: #D7D2F7;
+  --text-muted: #B2ACE0;
+  --text-link: #7CA5FF;
+  --text-link-hover: #B89BFF;
+
+  --color-success-text: #47E3C0;
+  --color-success-bg: rgba(34, 195, 160, 0.14);
+  --color-danger: #FF6B93;
+  --color-danger-bg: rgba(209, 36, 82, 0.18);
+  --color-danger-border: rgba(255, 107, 147, 0.35);
+
+  --border-subtle: #322C63;
+  --border-strong: #4A428A;
+  --border-focus: #6B97FF;
+
+  --badge-verified-bg: rgba(47, 107, 255, 0.18);
+  --badge-verified-text: #9CBEFF;
+  --badge-verified-border: rgba(47, 107, 255, 0.4);
+
+  --badge-ai-bg: rgba(91, 43, 217, 0.24);
+  --badge-ai-text: #C7B2FF;
+  --badge-ai-border: rgba(139, 98, 255, 0.45);
+
+  --badge-personalized-bg: rgba(233, 30, 143, 0.2);
+  --badge-personalized-text: #FF9DD2;
+  --badge-personalized-border: rgba(233, 30, 143, 0.4);
+
+  --badge-gold-bg: rgba(244, 180, 0, 0.16);
+  --badge-gold-border: rgba(244, 180, 0, 0.45);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.36);
+  --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.48);
+  --shadow-focus: 0 0 0 3px rgba(107, 151, 255, 0.35);
+}

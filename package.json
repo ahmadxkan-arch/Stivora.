@@ -1,0 +1,26 @@
+{
+  "name": "stivora",
+  "version": "1.0.0",
+  "description": "Stivora — Where Stories Come Alive. AI Story Search & Multi-Voice Audio Story Platform.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview",
+    "start": "node server/index.mjs",
+    "test": "node -e \"import('vite').then(async ({ createServer }) => { const s = await createServer({ server: { middlewareMode: true }, appType: 'custom' }); await s.ssrLoadModule('/tests/stivora.test.ts'); await s.close(); })\""
+  },
+  "dependencies": {
+    "lucide-react": "^1.82.0",
+    "react": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}

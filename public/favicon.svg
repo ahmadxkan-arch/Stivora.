@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="16" fill="#FFFFFF" stroke="#E4E0F5" stroke-width="2" />
+  <text
+    x="32"
+    y="40"
+    text-anchor="middle"
+    font-family="Plus Jakarta Sans, Inter, sans-serif"
+    font-size="14"
+    font-weight="800"
+    fill="#3A1F8F"
+  >Stivora</text>
+</svg>
